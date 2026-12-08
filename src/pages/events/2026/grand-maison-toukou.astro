@@ -1,0 +1,824 @@
+---
+import Layout from "@layouts/Layout.astro";
+import { Image } from "astro:assets";
+import "@fontsource/shippori-mincho/500.css";
+import "@fontsource/shippori-mincho/700.css";
+
+import starImg from "@assets/events/2026/grand-maison-toukou/star.webp";
+import plateImg from "@assets/events/2026/grand-maison-toukou/plate.webp";
+import pastaImg from "@assets/events/2026/grand-maison-toukou/pasta.jpg";
+import nasuImg from "@assets/events/2026/grand-maison-toukou/nasu.jpg";
+import curryImg from "@assets/events/2026/grand-maison-toukou/curry.jpg";
+
+const title = "グランメゾン東工";
+
+const description =
+  "ドラマ「グランメゾン東京」の料理を再現しながら交流する料理会「グランメゾン東工」を Taki Plaza B2F キッチンスペースで開催します！";
+
+const sessions = [
+  { label: "第1回", date: "12/15 (Tue)", dish: "ジビエカレー" },
+  { label: "第2回", date: "12/22 (Tue)", dish: "抹茶のクリームパスタ" },
+  { label: "第3回", date: "1/5 (Tue)", dish: "茄子のプレッセ" },
+];
+
+const timeline = [
+  {
+    time: "17:00-17:20",
+    title: "企画の概要説明・自己紹介",
+  },
+  {
+    time: "17:20-19:00",
+    title: "調理タイム",
+  },
+  {
+    time: "19:00-19:40",
+    title: "実食",
+  },
+  {
+    time: "19:40-19:55",
+    title: "片付け",
+  },
+];
+---
+
+<Layout title={title} description={description}>
+  <div class="event-page">
+    <div class="content-column-wrapper">
+      <section class="hero">
+        <p class="kicker">GRAND MAISON TOKO</p>
+        <h1 class="hero-title">
+          グランメゾン<span class="title-star">★</span>東工
+        </h1>
+        <p class="stars" aria-hidden="true">
+          <Image src={starImg} alt="" class="stars-icon" />
+          <Image src={starImg} alt="" class="stars-icon" />
+          <Image src={starImg} alt="" class="stars-icon" />
+        </p>
+        <p class="hero-location">at Taki Plaza B2F キッチンスペース</p>
+
+        <div class="plate">
+          <Image src={plateImg} alt="お皿に盛られた一皿のイラスト" />
+        </div>
+
+        <p class="hero-tagline">～最高の一皿を～</p>
+
+        <p class="hero-copy">
+          ドラマ『グランメゾン東京』の料理を、仲間と一緒に再現してみませんか？
+        </p>
+
+        <div class="hero-info">
+          <div class="hero-datetime">
+            <p>日時：</p>
+            <div>
+              <p>全3回　12/15・12/22・1/5 (Tue)</p>
+              <p>17:00~20:00</p>
+            </div>
+          </div>
+          <p>場所：Taki Plaza B2F キッチンスペース</p>
+        </div>
+      </section>
+
+      <section class="about">
+        <h2 class="tagline">概要・目的</h2>
+        <div class="intro-card">
+          <p>
+            TPGコミュニティ班がドラマ『グランメゾン東京』に登場する料理をみんなで再現する料理会「グランメゾン東工」を開催します！
+          </p>
+          <p>
+            料理を通して、ドラマの世界観を楽しみましょう！
+          </p>
+        </div>
+      </section>
+
+      <section class="menu">
+        <h2 class="tagline">再現する料理</h2>
+        <p class="menu-note">※全3回に分けて、ドラマに登場する3品を再現します！</p>
+
+        <ol class="dish-menu">
+          <li class="dish-item">
+            <div class="dish-head">
+              <span class="dish-no">I</span>
+              <div class="dish-photo">
+                <div class="photo-frame">
+                  <Image src={curryImg} alt="ジビエカレー" width={160} height={160} class="dish-photo-img" />
+                </div>
+              </div>
+            </div>
+            <div class="dish-body">
+              <h3>ジビエカレー</h3>
+              <p class="dish-date">第1回：12/15 (Tue)</p>
+              <p>鹿ひき肉を煮込んだルーを、ガーリックライスにたっぷりと。</p>
+            </div>
+          </li>
+
+          <li class="dish-item">
+            <div class="dish-head">
+              <span class="dish-no">II</span>
+              <div class="dish-photo">
+                <div class="photo-frame">
+                  <Image src={pastaImg} alt="抹茶のクリームパスタ" width={160} height={160} class="dish-photo-img" />
+                </div>
+              </div>
+            </div>
+            <div class="dish-body">
+              <h3>抹茶のクリームパスタ</h3>
+              <p class="dish-date">第2回：12/22 (Tue)</p>
+              <p>抹茶のソースをまとわせた、生ハムとベーコンの濃厚クリームパスタ。</p>
+            </div>
+          </li>
+
+          <li class="dish-item">
+            <div class="dish-head">
+              <span class="dish-no">III</span>
+              <div class="dish-photo">
+                <div class="photo-frame">
+                  <Image src={nasuImg} alt="茄子のプレッセ" width={160} height={160} class="dish-photo-img" />
+                </div>
+              </div>
+            </div>
+            <div class="dish-body">
+              <h3>茄子のプレッセ</h3>
+              <p class="dish-date">第3回：1/5 (Tue)</p>
+              <p>焼いたレバーを茄子でプレスした一皿。カカオクッキーをアクセントに加えます。</p>
+            </div>
+          </li>
+        </ol>
+
+        <p class="image-disclaimer">※写真はイメージです。</p>
+      </section>
+
+      <section class="schedule">
+        <h2 class="tagline">当日の流れ</h2>
+        <ol class="timeline">
+          {
+            timeline.map((step) => (
+              <li class="timeline-step">
+                <p class="timeline-time">{step.time}</p>
+                <div>
+                  <h3>{step.title}</h3>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+
+      <section class="info">
+        <h2 class="tagline">開催概要</h2>
+        <div class="info-card">
+          <dl class="info-list">
+            <div class="info-row">
+              <dt>日程</dt>
+              <dd>
+                {
+                  sessions.map((session, i) => (
+                    <>
+                      {session.label}：{session.date} 17:00~20:00　{session.dish}
+                      {i < sessions.length - 1 && <br />}
+                    </>
+                  ))
+                }
+              </dd>
+            </div>
+
+            <div class="info-row">
+              <dt>場所</dt>
+              <dd>Taki Plaza B2F キッチンスペース</dd>
+            </div>
+
+            <div class="info-row">
+              <dt>対象</dt>
+              <dd>東京科学大学の学生</dd>
+            </div>
+
+            <div class="info-row">
+              <dt>参加費</dt>
+              <dd>無料</dd>
+            </div>
+
+            <div class="info-row">
+              <dt>募集人数</dt>
+              <dd>各回5人前後（定員を超えた場合は先着順）</dd>
+            </div>
+
+            <div class="info-row">
+              <dt>申込方法</dt>
+              <dd>
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLSc1xeXk1uijet0Hyo9aw2CjFYSJqR59dIX8_DvBxPN4so-AMA/viewform"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  参加申込みフォーム
+                </a>
+                よりお申し込みください
+              </dd>
+            </div>
+
+            <div class="info-row">
+              <dt>募集期間</dt>
+              <dd>ただいま受付中です（定員になり次第締め切ります）</dd>
+            </div>
+
+            <div class="info-row">
+              <dt>問い合わせ</dt>
+              <dd>
+                <a href="mailto:takiplazagardener.community@gmail.com">
+                  takiplazagardener.community@gmail.com
+                </a>
+              </dd>
+            </div>
+
+            <div class="info-row">
+              <dt>主催</dt>
+              <dd>Taki Plaza Gardener</dd>
+            </div>
+
+            <div class="info-row">
+              <dt>後援</dt>
+              <dd><a href="https://www.kuramae.ne.jp/">蔵前工業会</a></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="notes">
+        <h2 class="tagline">参加にあたって</h2>
+        <div class="notes-card">
+          <div class="allergy-info">
+            <h3>アレルギーについて</h3>
+            <p class="allergy-note">
+              食物アレルギーをお持ちの方には、可能な範囲で個別に対応いたします（該当食材を除いて調理する、取り分けてご用意するなど）。ご希望の方は、お申し込みフォームにアレルギーの内容をご記入ください。
+            </p>
+
+            <p class="allergy-subheading">各回で使う主なアレルゲン</p>
+            <ul class="allergy-list">
+              <li>
+                <span class="allergy-dish">ジビエカレー</span>
+                <span class="allergy-items">特になし</span>
+              </li>
+              <li>
+                <span class="allergy-dish">抹茶のクリームパスタ</span>
+                <span class="allergy-items">乳、小麦粉</span>
+              </li>
+              <li>
+                <span class="allergy-dish">茄子のプレッセ</span>
+                <span class="allergy-items">卵、小麦粉</span>
+              </li>
+            </ul>
+
+            <p class="allergy-warning">
+              なお、調理中は清掃・洗浄をこまめに行っていますが、すべての料理を同じキッチン・同じ調理器具で作るため、ごく微量の混入を完全に防ぐことはできません。この点をご理解のうえ、参加するかどうかはご自身でご判断ください。重度のアレルギーをお持ちの方（微量でも症状が出る方など）は、安全のため参加をお控えいただきますようお願いいたします。
+            </p>
+          </div>
+
+          <ul class="notes-list">
+            <li>各回単独でご参加いただけます（全3回通しでの参加でなくても大丈夫です）。</li>
+            <li>当日の詳しいご案内は、参加者の方に個別にお伝えします！</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </div>
+</Layout>
+
+<style>
+  .event-page {
+    --black: #1c1a16;
+    --line: #6b6150;
+    --olive: #c3cf2c;
+    --white: #ffffff;
+    --bg: #f0ece1;
+    --meat: #a94256;
+    --sauce: #6b4226;
+
+    position: relative;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--black);
+    font-family:
+      "Noto Sans JP Variable",
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Helvetica Neue",
+      sans-serif;
+  }
+
+  .event-page * {
+    box-sizing: border-box;
+  }
+
+  .content-column-wrapper {
+    width: min(94vw, 880px);
+    min-height: 100vh;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 3rem);
+  }
+
+  .hero {
+    padding: clamp(3rem, 10vw, 6rem) clamp(1rem, 5vw, 4rem) clamp(2rem, 6vw, 3rem);
+    text-align: center;
+  }
+
+  .kicker {
+    margin: 0 0 0.5rem;
+    font-family: "Shippori Mincho", Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(1rem, 2.6vw, 1.3rem);
+    letter-spacing: 0.3em;
+    color: var(--olive);
+  }
+
+  .hero-title {
+    margin: 0 0 0.5rem;
+    font-family: "Shippori Mincho", "Noto Sans JP Variable", serif;
+    font-weight: 700;
+    font-size: clamp(2rem, 8vw, 3.4rem);
+    letter-spacing: 0.04em;
+    color: var(--black);
+  }
+
+  .title-star {
+    display: inline-block;
+    margin: 0 0.02em;
+    font-size: 0.62em;
+    vertical-align: 0.08em;
+    color: var(--black);
+  }
+
+  .stars {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0 0 1.25rem;
+  }
+
+  :global(.stars-icon) {
+    display: block;
+    width: clamp(1.1rem, 3vw, 1.4rem);
+    height: auto;
+  }
+
+  .hero-location {
+    margin: 0 0 1.75rem;
+    font-family: "Shippori Mincho", "Noto Sans JP Variable", serif;
+    font-weight: 500;
+    font-size: clamp(1rem, 2.4vw, 1.2rem);
+  }
+
+  .plate {
+    width: clamp(140px, 32vw, 190px);
+    margin: 0 auto 1.75rem;
+  }
+
+  .plate :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-tagline {
+    margin: 0 0 1.25rem;
+    font-family: "Shippori Mincho", "Noto Sans JP Variable", serif;
+    font-weight: 700;
+    font-size: clamp(1.2rem, 3.6vw, 1.5rem);
+  }
+
+  .hero-copy {
+    margin: 0 auto 2rem;
+    max-width: 28rem;
+    font-size: clamp(0.9rem, 2.1vw, 1rem);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--black);
+    opacity: 0.8;
+  }
+
+  .hero-info {
+    display: inline-grid;
+    gap: 0.6rem;
+    padding: 1.25rem 1.75rem;
+    background: var(--white);
+    border: 2px solid var(--line);
+    box-shadow: 6px 6px 0 var(--olive);
+    font-weight: 500;
+    text-align: left;
+  }
+
+  .hero-datetime {
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+  }
+
+  .hero-info p {
+    margin: 0;
+    font-size: clamp(0.95rem, 2.1vw, 1.1rem);
+  }
+
+  .tagline {
+    position: relative;
+    display: inline-block;
+    margin: 0 0 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--line);
+    font-family: "Shippori Mincho", "Noto Sans JP Variable", serif;
+    font-weight: 700;
+    font-size: clamp(1.3rem, 4vw, 1.75rem);
+    letter-spacing: 0.04em;
+    color: var(--black);
+  }
+
+  .tagline::before {
+    content: "★";
+    margin-right: 0.45em;
+    color: var(--olive);
+    font-size: 0.7em;
+  }
+
+  .about,
+  .menu,
+  .schedule {
+    padding: clamp(2rem, 8vw, 4rem) clamp(1rem, 5vw, 4rem);
+  }
+
+  .info {
+    padding: clamp(3rem, 10vw, 6rem) clamp(1rem, 5vw, 4rem);
+  }
+
+  .notes {
+    padding: clamp(2rem, 8vw, 4rem) clamp(1rem, 5vw, 4rem) clamp(4rem, 10vw, 6rem);
+  }
+
+  .intro-card,
+  .info-card,
+  .notes-card {
+    width: calc(100% - 6px);
+    margin-inline: auto;
+    padding: clamp(1.75rem, 5vw, 2.75rem);
+    background: var(--white);
+    border: 2px solid var(--line);
+    box-shadow: 6px 6px 0 var(--olive);
+  }
+
+  .intro-card p {
+    margin: 0 0 1rem;
+    font-weight: 500;
+    line-height: 1.9;
+  }
+
+  .intro-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .menu-note {
+    margin: -1rem 0 2rem;
+    font-weight: 700;
+  }
+
+  .dish-menu {
+    display: grid;
+    gap: 0;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .image-disclaimer {
+    margin: 0;
+    text-align: right;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+    opacity: 0.65;
+  }
+
+  .dish-item {
+    display: grid;
+    grid-template-columns: 7.5rem 1fr;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .dish-item:first-child {
+    padding-top: 0;
+  }
+
+  .dish-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .dish-head {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+  }
+
+  .dish-no {
+    display: grid;
+    place-items: center;
+    width: 2.1rem;
+    height: 2.1rem;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    font-family: "Shippori Mincho", "Noto Sans JP Variable", serif;
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--black);
+  }
+
+  .dish-photo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .photo-frame {
+    display: grid;
+    place-items: center;
+    width: 4.6rem;
+    height: 4.6rem;
+    overflow: hidden;
+    background: rgba(195, 207, 44, 0.12);
+    border: 1px solid var(--line);
+    border-radius: 50%;
+  }
+
+  .photo-frame svg {
+    width: 58%;
+    height: 58%;
+  }
+
+  :global(.dish-photo-img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .photo-ink {
+    stroke: var(--line);
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .photo-ring {
+    fill: none;
+    stroke: var(--olive);
+    stroke-width: 2;
+  }
+
+  .photo-dot {
+    fill: var(--olive);
+  }
+
+  .photo-label {
+    margin: 0;
+    font-size: 0.62rem;
+    letter-spacing: 0.04em;
+    color: var(--black);
+    opacity: 0.6;
+  }
+
+  .dish-body h3 {
+    margin: 0 0 0.4rem;
+    font-family: "Shippori Mincho", "Noto Sans JP Variable", serif;
+    font-weight: 700;
+    font-size: clamp(1.05rem, 2.6vw, 1.25rem);
+    letter-spacing: 0.04em;
+  }
+
+  .dish-body p {
+    margin: 0;
+    font-weight: 500;
+    line-height: 1.75;
+  }
+
+  .dish-body p.dish-date {
+    margin: 0 0 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--black);
+    opacity: 0.6;
+  }
+
+  .timeline {
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .timeline-step {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .timeline-step:first-child {
+    padding-top: 0;
+  }
+
+  .timeline-step:last-child {
+    border-bottom: none;
+  }
+
+  .timeline-time {
+    margin: 0;
+    font-family: "Shippori Mincho", "Noto Sans JP Variable", serif;
+    font-weight: 500;
+    font-size: 0.95rem;
+  }
+
+  .timeline-step h3 {
+    margin: 0 0 0.3rem;
+    font-size: clamp(1.05rem, 2.6vw, 1.2rem);
+    font-weight: 700;
+  }
+
+  .timeline-step p {
+    margin: 0;
+    font-weight: 500;
+    line-height: 1.7;
+  }
+
+  .info-list {
+    display: grid;
+    gap: 1rem;
+    margin: 0 0 1.5rem;
+  }
+
+  .info-row {
+    display: grid;
+    grid-template-columns: 8rem 1fr;
+    gap: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .info-row:last-child {
+    border-bottom: none;
+  }
+
+  .info-row dt {
+    font-family: "Shippori Mincho", "Noto Sans JP Variable", serif;
+    font-weight: 700;
+  }
+
+  .info-row dd {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  .info-row a {
+    color: inherit;
+  }
+
+  .allergy-info {
+    margin-bottom: 1.75rem;
+    padding-bottom: 1.75rem;
+    border-bottom: 2px solid var(--line);
+  }
+
+  .allergy-info h3 {
+    margin: 0 0 1rem;
+    font-family: "Shippori Mincho", "Noto Sans JP Variable", serif;
+    font-weight: 700;
+    font-size: clamp(1.05rem, 2.6vw, 1.2rem);
+  }
+
+  .allergy-list {
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .allergy-list li {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 1rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--line);
+    font-weight: 500;
+  }
+
+  .allergy-list li:last-child {
+    border-bottom: none;
+  }
+
+  .allergy-dish {
+    font-weight: 700;
+  }
+
+  .allergy-note {
+    margin: 0 0 1.25rem;
+    font-weight: 500;
+    line-height: 1.8;
+  }
+
+  .allergy-subheading {
+    margin: 0 0 0.75rem;
+    font-weight: 700;
+  }
+
+  .allergy-warning {
+    margin: 1.25rem 0 0;
+    padding: 1rem 1.25rem;
+    background: rgba(169, 66, 86, 0.08);
+    border-left: 3px solid var(--meat);
+    font-weight: 500;
+    line-height: 1.8;
+  }
+
+  .notes-list {
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .notes-list li {
+    position: relative;
+    padding: 0.9rem 0 0.9rem 1.3rem;
+    border-bottom: 1px solid var(--line);
+    font-weight: 500;
+    line-height: 1.7;
+  }
+
+  .notes-list li:last-child {
+    border-bottom: none;
+  }
+
+  .notes-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.75em;
+    width: 0.4rem;
+    height: 0.4rem;
+    background: var(--olive);
+    border-radius: 50%;
+  }
+
+  @media (max-width: 760px) {
+    .info-row,
+    .allergy-list li {
+      grid-template-columns: 1fr;
+      gap: 0.2rem;
+    }
+
+    .intro-card,
+    .info-card,
+    .notes-card {
+      width: calc(100% - 4px);
+      box-shadow: 4px 4px 0 var(--olive);
+    }
+
+    .timeline-step {
+      grid-template-columns: 1fr;
+      gap: 0.3rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .content-column-wrapper {
+      width: 100%;
+      padding-inline: 0.75rem;
+    }
+
+    .hero-info {
+      display: grid;
+      width: 100%;
+    }
+
+    .about,
+    .menu,
+    .schedule,
+    .info,
+    .notes {
+      padding-inline: 0.25rem;
+    }
+
+    .dish-item {
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+
+    .info-row dd {
+      font-size: 0.95rem;
+      overflow-wrap: anywhere;
+    }
+  }
+</style>
