@@ -42,7 +42,7 @@ export const events: Event[] = [
     year: 2026,
     path: "/2026/grand-maison-toukou/",
     thumbnail: grandMaisonToukouThumb,
-    date: "2026-12-15",
+    date: "2027-1-5",
     time: "17:00~20:00",
   },
   {
